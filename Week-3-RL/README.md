@@ -4,11 +4,11 @@ Here are the coding tasks for Rl. Work through them in order.
 
 If a task needs a pre-built environment or helper, it's already sitting in that folder's `given/` directory (Don't modify `given/` directory guys, write your code outside it).
 
-- Just a few things to note
+Just a few things to note
 
 Don't depend completely on AI or get it to write your code for you. Struggle with the docs, experiment, break things, debug, and figure stuff out yourself. That is the whole point!
 
-If you just AI-generate everything, I *will* know. And I'll either send Voldemort after you.
+If you just AI-generate everything, I *will* know. And I'll send Voldemort after you.
 
 ![alt text](image.png)
 
