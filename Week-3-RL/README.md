@@ -27,11 +27,8 @@ Don't hesitate to reach out to us if you are stuck.
 
 ## Getting Started & Resources
 - Packages needed: `pip install numpy matplotlib torch gymnasium stable-baselines3 networkx pandas scipy`
-- **No AI copy-paste:** Don't depend completely on AI or generate your code using AI. Struggle with the docs and write it yourself—that's the whole point. If you just AI-generate it, I *will* know, and I'll either send Voldemort after you or, worse, come for you myself.
 
 - YT Videos : https://youtube.com/playlist?list=PLqYmG7hTraZDM-OYHWgPebj2MfCFzFObQ&si=d_AyDSyTHsC3NtzK
-
-</br>
 
 - Other Docs:
 
