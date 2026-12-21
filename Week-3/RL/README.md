@@ -8,7 +8,7 @@ Just a few things to note
 
 Don't depend completely on AI or get it to write your code for you. Struggle with the docs, experiment, break things, debug, and figure stuff out yourself. That is the whole point!
 
-If you just AI-generate everything, I([grass-overflow](https://github.com/grass-overflow)) *will* know. And I'll send Voldemort after you.
+If you just AI-generate everything, [I](https://github.com/grass-overflow) *will* know. And I'll send Voldemort after you.
 
 ![alt text](image.png)
 
