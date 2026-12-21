@@ -1,4 +1,4 @@
-# Week 4 — CFR-RL Paper Study
+# Week 3 — CFR-RL Paper Study
 
 ## Goal
 
@@ -15,7 +15,7 @@ Understand how CFR-RL selects a small set of critical flows and then reroutes th
 
 ### New concept to learn: the LP rerouting step
 
-Week 3 covers RL and policy gradients, but the paper's selected flows are routed by a linear program (LP). Review the idea of a **multi-commodity flow**: each flow is a commodity, candidate paths determine where its demand may go, and link-capacity constraints limit the total load. In CFR-RL, RL selects flows; the LP chooses how selected traffic is distributed over candidate paths while minimizing maximum link utilization (MLU).
+Week 3 , Ml part  covers RL and policy gradients, but the paper's selected flows are routed by a linear program (LP). Review the idea of a **multi-commodity flow**: each flow is a commodity, candidate paths determine where its demand may go, and link-capacity constraints limit the total load. In CFR-RL, RL selects flows; the LP chooses how selected traffic is distributed over candidate paths while minimizing maximum link utilization (MLU).
 
 - [SciPy `linprog` tutorial](https://docs.scipy.org/doc/scipy/tutorial/optimize.html#linear-programming-linprog) — focus on decision variables, objective, equality/inequality constraints, and bounds. No implementation is required for this reading task.
 
